@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+            <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+
+    <style>
+        body{
+            font-style: italic;
+            margin: 20px;
+        }
+    .font{
+        font-style: italic;
+        background-color: lightblue;
+        border-radius: 15px;
+    }
+    nav {
+        background: white;
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+    }   
+    .line{
+        font-size: 20px;
+    }
+    .p-p{
+        height: 150px;
+        width: 150px;
+        border-radius: 50%;
+        margin-top: 20px;
+    }
+    .container{
+       display: flex;
+        height: 200px;
+        width: 50%;
+         background-color: #DCEBFA;
+         border-radius: 15px;
+         margin-left: 20px;
+    }
+    .edit-btn {
+    background-color: rgb(58, 58, 58);
+    color: rgb(255, 255, 255);
+    border:none;
+    padding: 12px 25px;
+    border-radius: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    height: 50px;
+    width: 150px;
+    justify-content: center;
+    margin-top: 70px;
+    margin-left: 70px;
+    }
+    .account-box {
+    background-color: #DCEBFA;
+    width: 300px;
+    height: 120px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border: 1px solid lightblue;
+}
+
+.account-box i {
+    font-size: 30px;
+    color: blue;
+}
+
+.account-box:hover {
+    background-color: lightblue;
+}
+    </style>
+</head>
+<body>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"></script>
+
+
+<nav class="font">
+    <b class="line">BuyNex</b>
+    <a href="Home.html" class="back-btn">
+        <i class="bi bi-arrow-left"></i>back to Home
+    </a>
+</nav>
+
+<h2 class="ms-5 mt-4">Your Profile</h2>
+<div class="container">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyh9ZR7j2Oi5JHGSIe2mt2cgeVlwQb4mXg3kXIaPgEJQ&s=10" alt="" class="p-p">
+
+   <div class="ms-5 p-3">
+      <h5>Tony Stark</h5>
+     <br>
+    <h5 > starkindustries@26.com</h5>
+    <br>
+    <h5>USA , Washington</h5>
+    
+   </div>
+
+  <button class="edit-btn">
+    <i class="bi bi-pencil-fill"></i> Edit Profile
+</button>
+</div>
+ <h2 class="ms-5 mt-5">My Account</h2>
+ <div class="d-flex gap-4 ms-4 mt-4">
+
+    <div class="account-box">
+     
+        <h4>My Orders</h4>
+    </div>
+
+    <div class="account-box">
+        
+        <h4>My Wishlist</h4>
+    </div>
+
+</div>
+
+</body>
+</html>

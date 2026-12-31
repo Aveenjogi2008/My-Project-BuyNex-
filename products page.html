@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy Nex</title>
+<style>
+body {
+    font-family: Arial;
+    background: #0b1220;
+    padding: 15px;
+    font-style: italic;
+}
+.m{
+    color: blue;
+}
+.container {
+    background: #f4f6fb;
+    padding: 20px;
+    border-radius: 15px;   
+}
+.font{
+    font-style: italic;
+    background-color: lightblue;
+    border-radius: 15px;
+}
+.line{
+    text-decoration: underline;
+}
+nav {
+    background: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.main {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+}
+.sidebar {
+    width: 18%;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+.products {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    align-items: start;
+}
+.card {
+    background: white;
+    padding: 12px;
+    border-radius: 15px;
+}
+.card img {
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+    background: #e7edf7;
+    border-radius: 10px;
+}
+.price {
+    font-weight: bold;
+}
+footer {
+    background: #101c30;
+    color: white;
+    padding: 20px;
+    margin-top: 35px;
+}
+</style>
+</head>
+<body>
+  <div class="container">
+<nav class="font">
+    <b class="line">BuyNex</b>
+    <a href="Home.html" class="back-btn">
+        <i class="bi bi-arrow-left"></i>back to Home
+    </a>
+</nav>
+
+<h2>All Products</h2>
+<p>Find the right tech for your everyday needs.</p>
+    <div class="main">
+    <!-- <div class="sidebar">
+    <h3>CATEGORIES</h3>
+    <br><br>
+        <h3>For You</h3>
+        <br><br>
+        <p>▪ All products</p>
+        <br><br><br>
+        <p>▪ Smartphones</p>
+        <br><br><br>
+        <p>▪ Laptops</p>
+         <br><br><br>
+        <p>▪ Headphones</p>
+         <br><br><br>
+        <p>▪ Wearables</p>
+         <br><br><br>
+        <p>▪ Accessories</p>
+         <br><br><br>
+        <p>Smart watches</p>
+         <br><br><br>
+        <p>Proteins</p>
+         <br><br><br>
+        <p>Gym Equipments</p>
+         <br><br><br>
+        <p>Beauty</p>
+         <br><br><br>
+         <p>Sports/fit</p>
+          <br><br><br>
+            <p>Fashion</p>
+         <br><br><br>
+            <p>Food / Health</p>
+             <br><br><br>
+             <p>perfumes</p>
+
+</div> -->
+    <div class="products">
+        <div class="card">
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7UxuPpPUOc8KBzayEbGE-i9Xkle24XZOBT0LdMY3Y4Q&s=10">
+    <h3>Google pixel 11</h3>
+    <p class="price">₹24,999</p>
+ <a href="product 1.html" class="details">View Details</a>
+</div>
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXAHvTmrFfvAgPMqsZRLEiukh-UGc5rEBKfjznHsTREQ&s=10">
+        <h3>Lenovo</h3>
+        <p class="price">₹54,990</p>
+ <a href="product.html" class="details">View Details</a>
+</div>
+    <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAW4vJzp1ufKSwD_QGmRLFtBnjwuNx04tfa__8oC7brA&s=10">
+        <h3>polo shirt</h3>
+        <p class="price">₹15,000</p>
+ <a href="product 3.html" class="details">View Details</a>
+</div>
+     <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcpWIUvCEoe-q6Xx9m4v7a_AqJBUwY7IfBDSl-mQipJg&s=10">
+    <h3>Rolex</h3>
+    <p class="price">₹200000</p>
+  <a href="" class="details">View Details</a>
+
+</div>
+        <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsGFU53nMRbra-rm53AYAC6qdT_UmSdMVeZPdmRY_G4A&s=10">
+        <h3>Mini Speaker</h3>
+        <p class="price">₹999</p>
+  <a href="" class="details">View Details</a>
+</div>
+        <div class="card">
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRf1S4SWZVm7asuJYScc0Slzvlhjj-uq8IsNpssWlSVsb71nLqdI4elzsfaOeOt0yFW4REyXxKS7y-xShujBowSpsTtqZK_zqaOS_35jbSHbM9cnGDeB211q5Oz4s4CKadqPs0_6Fg&usqp=CAc">
+        <h3>GNC Protein </h3>
+        <p class="price">₹4999</p>
+  <a href="product 4.html" class="details">View Details</a>
+ 
+</div>
+        <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQepvvSqqI00AJwOvbLXDxGydaPLBvtjr0OIHKFujW5xw&s=10">
+        <h3>Gym Equipments</h3>
+        <p class="price">₹999</p>
+  <a href="" class="details">View Details</a>
+</div>
+        <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT751InK_M36owSIy6WnjAR3hzieE_IUPyqksK5T4I1Q&s=10">
+        <h3>Food and  Protein </h3>
+        <p class="price">₹499</p>
+  <a href="" class="details">View Details</a>
+ 
+</div>
+        <div class="card">
+        <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQSnVn_KFD_IVmnlfjJ0cVbzLcKpubLcv1CtdlC5afvRJh3qt8zorcbbesHpSwZqO_5BEILOiJVo46tXj5SEEHbMf1isgbXkGjnqoLsqaUsco2Vb9liW9KbKA1JeVFFUVzwI7rkWqI&usqp=CAc">
+        <h3>Bags</h3>
+        <p class="price">₹2000</p>
+  <a href="" class="details">View Details</a>
+</div>
+        <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXEbylzvcAhJXpNcolrXUhKNnOyBoDUg5kng_Joh3LRA&s=10">
+        <h3>Auto accessories </h3>
+        <p class="price">₹30000</p>
+  <a href="" class="details">View Details</a>
+ 
+</div>
+        <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8nnicaRiAKLZJvYDwKHENgtL0T5Kik1K4crK3-0xLxA&s=10">
+        <h3>Smart Watches</h3>
+        <p class="price">₹1499</p>
+  <a href="" class="details">View Details</a>
+</div>
+        <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAmUNex9bdmmyudcKWMszgzyIwutBXoeKy47UYLDK8Dg&s=10">
+        <h3>Beauty </h3>
+        <p class="price">₹4999</p>
+  <a href="" class="details">View Details</a>
+ 
+</div>
+        <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCHmPmsN4xl-bwR6kCjUGLFtbg2zsn5JomRK1PFY0yBA&s=10">
+        <h3>Google Phone</h3>
+        <p class="price">₹99999</p>
+  <a href="" class="details">View Details</a>
+</div>
+        <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWUdUH0LkJPIsfS_AoMY6qn7LuR_p4qPCfnNw0VQYrAQ&s=10">
+        <h3>sports </h3>
+        <p class="price">₹4999</p>
+  <a href="" class="details">View Details</a>
+ 
+</div>
+        <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9viq46NFIHQuCNwk6oYFHYBE_hIQg_ab04jL8HOdX-g&s=10">
+        <h3>Perfumes</h3>
+        <p class="price">₹999</p>
+
+<a href="product 2.html" class="details">View Details</a>
+</div>
+        <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhemjsXbqrJBQ8zEL1t8WcTRc0cdB3CbPW7gxwWY41Vw&s">
+        <h3>Dress</h3>
+        <p class="price">₹4999</p>
+  <a href="" class="details">View Details</a>
+ 
+</div>
+        <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdoou4ecwPW8pdVEZ1PYA6PfCvhzaHKlt3f60Efr4i0A&s=10">
+        <h3>Cycle</h3>
+        <p class="price">₹9999</p>
+  <a href="" class="details">View Details</a>
+</div>
+        <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi7IlGKFbMn0Qet8leSJfp_zSW5HwjIX8Nkm_VvQa6ag&s=10">
+        <h3>Deca Protein </h3>
+        <p class="price">₹4999</p>
+  <a href="" class="details">View Details</a>
+ 
+</div>
+</div>
+</div>
+<footer>
+    <h3>Buy Nex</h3>
+    <p>Technology for everyday life.</p>
+    <br><br>
+    <p>SHOP: Phones | Laptops | Audio</p>
+</footer>
+</div>
+</body>
+</html>
